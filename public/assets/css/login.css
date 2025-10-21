@@ -1,0 +1,326 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 5px;
+    
+}
+
+.login{
+    display: flex;
+    padding-top: 14%;
+    padding-left: 16%;
+    background-image: url('../images/fond2.jpg');
+    background-size: cover;
+    position: relative;
+
+}
+
+.login .lien_admin{
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: white;
+}
+
+.formulaire{
+    top: 25%;
+    left: 8%;
+    min-height: 200px;
+    min-width: 20%;
+    /* border-top-left-radius: 25px; */
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    padding: 2%;
+    border: 1px solid;
+    color: white;
+    position: relative;
+}
+
+.formulaire img{
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  background: none;
+}
+
+.formulaire .element{
+    display: block;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.formulaire .element label{
+    width: 100%;
+}
+
+.formulaire .element input{
+    margin-top: 10px;
+    width: 100%;
+    height: 30px;
+}
+
+.formulaire .element input:hover{
+  cursor: pointer;
+  border: 2px solid blue;
+}
+
+.formulaire .foot {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.formulaire .foot input{
+    min-width: 80%;
+    min-height: 40px;
+}
+
+.formulaire .foot input:hover{
+  background-color: antiquewhite;
+  cursor: pointer;
+}
+
+
+/* show */
+
+.tete{
+    display: flex;
+    width: 98%;
+    margin: auto;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    height: 4vh;
+    padding: 5px;
+    /* background-color: white; */
+}
+
+.tete p{
+    margin-left: 50px;
+}
+
+
+.tete form input{
+    height: 30px;
+    
+}
+
+.tete form input[type="submit"],
+.tete form input[type="button"] {
+  background-color: rgb(245, 190, 117);
+  border: 1px solid white;
+  height: 40px;
+  color: white;
+}
+
+.tete form input[type="submit"]:hover,
+.tete form input[type="button"]:hover {
+  cursor: pointer;
+  padding: 10px;
+  height: 45px;
+  background-color: rgb(226, 219, 219);
+  color: antiquewhite;
+}
+
+.content{
+  margin-top: 40px;
+}
+.loader {
+    position: fixed;
+    top: 25%;
+    left: 35%;
+    width: 600px;
+    height: 400px;
+    display: none;
+    /* background-color: white; */
+  }
+
+  .loader img{
+    width: 100%;
+    height: 100%;
+  }
+
+
+  .contenu h1{
+    text-align: center;
+  }
+
+  .contenu .list{
+    max-width: 100%;
+    padding: 1%;
+    
+    max-height: 65vh;
+    overflow: auto;
+  }
+
+  .contenu .list .cad{
+    min-width: 320px;
+    max-width: 320px;
+    padding: 1%;
+    
+    display: flex;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    margin: 5px;
+    min-height: 80px;
+    display: inline-flex;
+    animation:opacity 1s forwards;
+   opacity: 0;
+  }
+
+  @keyframes opacity {
+    0% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0.5;
+    }
+    100% {
+      opacity: 0.95;
+    }
+  }
+
+  .contenu .list .cad div{
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+
+  .contenu .list .cad .img{
+    width: 30%;
+    height: 100%;
+  }
+
+  .contenu .list .cad .img img{
+    width: 100%;
+    height: 100%;
+  }
+
+  .contenu .list .desc {
+    width: 38%;
+    height: 100%;
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .contenu .list .bouton{
+    width: 32%;
+    min-height: 80px;
+  }
+
+  .contenu .list .bouton input{
+    width: 100%;
+    height: 100%;
+    border: 1px solid white;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    background-color: antiquewhite;
+  }
+
+  .contenu .list .bouton input:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+  }
+
+  
+  .contenu .bouton1{
+    width: 10%;
+    height: 40px;
+    margin-top: 20px;
+    display: none;
+  }
+
+  .contenu .bouton1 input{
+    width: 100%;
+    height: 100%;
+    border: 1px solid white;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    background-color: antiquewhite;
+  }
+
+  .contenu .bouton1 input:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+  }
+
+ 
+
+  .contenu .foot{
+    display: flex;
+    justify-content: center;
+  }
+
+  .contenu .foot a{
+    text-decoration: none;
+  }
+
+  .contenu .foot div{
+    padding:20px;
+    background-color: antiquewhite;
+    color: white;
+    width: 100%;
+    text-align: center;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+  }
+
+  .contenu .foot div:hover{
+    background-color: white;
+    color: antiquewhite;
+  }
+
+
+  .form{
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px;
+    height: 4hv;
+    width: 100%;
+    /* background-color: white; */
+   
+  }
+
+  .form form{
+    display: inline-flex;
+  }
+
+  .form form .element1{
+    display: block
+  }
+
+  .form form input{
+    height: 30px;
+  }
+
+  .form input[type="submit"]{
+  background-color: rgb(245, 190, 117);
+  border: 1px solid white;
+  height: 35px;
+  color: white;
+}
+
+.form input[type="submit"]:hover{
+  cursor: pointer;
+  padding: 10px;
+  background-color: rgb(226, 219, 219);
+  color: antiquewhite;
+}
+
+.acceuil{
+  background-image: url('../images/fond4.jpg');
+  background-size: cover;
+  /* background-position: center; */
+  color: white;
+}

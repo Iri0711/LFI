@@ -1,0 +1,3 @@
+traitement login: nom utilisateur , mdp.
+traitement inscription : verification 'existence (confirmation mot de passe)
+liste par categorie

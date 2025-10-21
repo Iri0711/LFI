@@ -1,0 +1,9 @@
+# Activer la réécriture des URL
+RewriteEngine On
+
+# Si le fichier ou le répertoire demandé n'existe pas, alors rediriger vers index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Rediriger toutes les requêtes vers index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
